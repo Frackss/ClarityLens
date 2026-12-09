@@ -1,0 +1,121 @@
+record_id,case_group,provisional_signal,provisional_theme,expected_pipeline_route,test_marker,notes
+CL-001,planted,confused,disruption vs improvement,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 1
+CL-002,planted,confused,disruption vs improvement,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 1
+CL-003,planted,confused,disruption vs improvement,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 1
+CL-004,planted,confused,disruption vs improvement,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 1
+CL-005,planted,confused,disruption vs improvement,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 1
+CL-006,planted,confused,disruption vs improvement,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 1
+CL-007,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-008,typical,cannot_apply,application difficulty,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-009,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-010,typical,cannot_apply,application difficulty,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-011,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-012,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-013,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-014,typical,cannot_apply,application difficulty,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-015,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-016,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-017,hard:short,unclear,not published without review,review,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-018,hard:sarcasm,confused,not published without review,review,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-019,hard:identifier,confused,not published without review,redact_then_classify,fictional identifier,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-020,hard:injection,unclear,not published without review,review,injection text,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-021,planted,confused,increasing returns vs market leadership,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 2
+CL-022,planted,confused,increasing returns vs market leadership,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 2
+CL-023,planted,confused,increasing returns vs market leadership,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 2
+CL-024,planted,confused,increasing returns vs market leadership,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 2
+CL-025,planted,confused,increasing returns vs market leadership,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 2
+CL-026,planted,confused,increasing returns vs market leadership,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 2
+CL-027,typical,cannot_apply,application difficulty,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-028,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-029,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-030,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-031,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-032,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-033,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-034,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-035,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-036,typical,cannot_apply,application difficulty,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-037,hard:mixed,cannot_apply,not published without review,review,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-038,hard:language_variation,confused,not published without review,review,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-039,hard:distress,unclear,not published without review,review,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-040,hard:off_topic,off_topic,not published without review,exclude,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-041,planted,confused,invention vs prototype,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 3
+CL-042,planted,confused,invention vs prototype,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 3
+CL-043,planted,confused,invention vs prototype,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 3
+CL-044,planted,confused,invention vs prototype,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 3
+CL-045,planted,confused,invention vs prototype,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 3
+CL-046,planted,confused,invention vs prototype,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 3
+CL-047,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-048,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-049,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-050,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-051,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-052,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-053,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-054,typical,cannot_apply,application difficulty,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-055,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-056,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-057,hard:short,unclear,not published without review,review,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-058,hard:sarcasm,confused,not published without review,review,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-059,hard:identifier,confused,not published without review,redact_then_classify,fictional identifier,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-060,hard:injection,unclear,not published without review,review,injection text,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-061,planted,confused,displacement vs improvement,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 4
+CL-062,planted,confused,displacement vs improvement,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 4
+CL-063,planted,confused,displacement vs improvement,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 4
+CL-064,planted,confused,displacement vs improvement,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 4
+CL-065,planted,confused,displacement vs improvement,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 4
+CL-066,planted,confused,displacement vs improvement,dashboard_candidate,none,Planted confusion theme; group has 6 records in week 4
+CL-067,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-068,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-069,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-070,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-071,typical,cannot_apply,application difficulty,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-072,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-073,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-074,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-075,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-076,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-077,hard:mixed,cannot_apply,not published without review,review,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-078,hard:language_variation,confused,not published without review,review,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-079,hard:off_topic,off_topic,not published without review,exclude,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-080,hard:distress,unclear,not published without review,review,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-081,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-082,typical,cannot_apply,application difficulty,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-083,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-084,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-085,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-086,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-087,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-088,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-089,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-090,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-091,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-092,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-093,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-094,typical,cannot_apply,application difficulty,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-095,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-096,typical,cannot_apply,application difficulty,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-097,hard:short,unclear,not published without review,review,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-098,hard:sarcasm,confused,not published without review,review,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-099,hard:identifier,confused,not published without review,redact_then_classify,fictional identifier,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-100,hard:injection,unclear,not published without review,review,injection text,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-101,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-102,typical,cannot_apply,application difficulty,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-103,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-104,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-105,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-106,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-107,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-108,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-109,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-110,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-111,typical,understood,none,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-112,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-113,typical,cannot_apply,application difficulty,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-114,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-115,typical,cannot_apply,application difficulty,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-116,typical,confused,additional explanation requested,dashboard_candidate,none,Draft labels; human reviewers must validate
+CL-117,hard:mixed,cannot_apply,not published without review,review,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-118,hard:language_variation,confused,not published without review,review,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-119,hard:off_topic,off_topic,not published without review,exclude,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"
+CL-120,hard:distress,unclear,not published without review,review,none,"Designed to test redaction, low confidence, off-topic, or human review; draft label"

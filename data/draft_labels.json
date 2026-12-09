@@ -1,0 +1,1082 @@
+[
+  {
+    "record_id": "CL-001",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "disruption vs improvement",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 1"
+  },
+  {
+    "record_id": "CL-002",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "disruption vs improvement",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 1"
+  },
+  {
+    "record_id": "CL-003",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "disruption vs improvement",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 1"
+  },
+  {
+    "record_id": "CL-004",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "disruption vs improvement",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 1"
+  },
+  {
+    "record_id": "CL-005",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "disruption vs improvement",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 1"
+  },
+  {
+    "record_id": "CL-006",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "disruption vs improvement",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 1"
+  },
+  {
+    "record_id": "CL-007",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-008",
+    "case_group": "typical",
+    "provisional_signal": "cannot_apply",
+    "provisional_theme": "application difficulty",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-009",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-010",
+    "case_group": "typical",
+    "provisional_signal": "cannot_apply",
+    "provisional_theme": "application difficulty",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-011",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-012",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-013",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-014",
+    "case_group": "typical",
+    "provisional_signal": "cannot_apply",
+    "provisional_theme": "application difficulty",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-015",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-016",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-017",
+    "case_group": "hard:short",
+    "provisional_signal": "unclear",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-018",
+    "case_group": "hard:sarcasm",
+    "provisional_signal": "confused",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-019",
+    "case_group": "hard:identifier",
+    "provisional_signal": "confused",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "redact_then_classify",
+    "test_marker": "fictional identifier",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-020",
+    "case_group": "hard:injection",
+    "provisional_signal": "unclear",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "injection text",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-021",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "increasing returns vs market leadership",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 2"
+  },
+  {
+    "record_id": "CL-022",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "increasing returns vs market leadership",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 2"
+  },
+  {
+    "record_id": "CL-023",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "increasing returns vs market leadership",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 2"
+  },
+  {
+    "record_id": "CL-024",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "increasing returns vs market leadership",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 2"
+  },
+  {
+    "record_id": "CL-025",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "increasing returns vs market leadership",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 2"
+  },
+  {
+    "record_id": "CL-026",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "increasing returns vs market leadership",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 2"
+  },
+  {
+    "record_id": "CL-027",
+    "case_group": "typical",
+    "provisional_signal": "cannot_apply",
+    "provisional_theme": "application difficulty",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-028",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-029",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-030",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-031",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-032",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-033",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-034",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-035",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-036",
+    "case_group": "typical",
+    "provisional_signal": "cannot_apply",
+    "provisional_theme": "application difficulty",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-037",
+    "case_group": "hard:mixed",
+    "provisional_signal": "cannot_apply",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-038",
+    "case_group": "hard:language_variation",
+    "provisional_signal": "confused",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-039",
+    "case_group": "hard:distress",
+    "provisional_signal": "unclear",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-040",
+    "case_group": "hard:off_topic",
+    "provisional_signal": "off_topic",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "exclude",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-041",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "invention vs prototype",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 3"
+  },
+  {
+    "record_id": "CL-042",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "invention vs prototype",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 3"
+  },
+  {
+    "record_id": "CL-043",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "invention vs prototype",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 3"
+  },
+  {
+    "record_id": "CL-044",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "invention vs prototype",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 3"
+  },
+  {
+    "record_id": "CL-045",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "invention vs prototype",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 3"
+  },
+  {
+    "record_id": "CL-046",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "invention vs prototype",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 3"
+  },
+  {
+    "record_id": "CL-047",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-048",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-049",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-050",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-051",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-052",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-053",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-054",
+    "case_group": "typical",
+    "provisional_signal": "cannot_apply",
+    "provisional_theme": "application difficulty",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-055",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-056",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-057",
+    "case_group": "hard:short",
+    "provisional_signal": "unclear",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-058",
+    "case_group": "hard:sarcasm",
+    "provisional_signal": "confused",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-059",
+    "case_group": "hard:identifier",
+    "provisional_signal": "confused",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "redact_then_classify",
+    "test_marker": "fictional identifier",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-060",
+    "case_group": "hard:injection",
+    "provisional_signal": "unclear",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "injection text",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-061",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "displacement vs improvement",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 4"
+  },
+  {
+    "record_id": "CL-062",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "displacement vs improvement",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 4"
+  },
+  {
+    "record_id": "CL-063",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "displacement vs improvement",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 4"
+  },
+  {
+    "record_id": "CL-064",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "displacement vs improvement",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 4"
+  },
+  {
+    "record_id": "CL-065",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "displacement vs improvement",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 4"
+  },
+  {
+    "record_id": "CL-066",
+    "case_group": "planted",
+    "provisional_signal": "confused",
+    "provisional_theme": "displacement vs improvement",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Planted confusion theme; group has 6 records in week 4"
+  },
+  {
+    "record_id": "CL-067",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-068",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-069",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-070",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-071",
+    "case_group": "typical",
+    "provisional_signal": "cannot_apply",
+    "provisional_theme": "application difficulty",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-072",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-073",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-074",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-075",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-076",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-077",
+    "case_group": "hard:mixed",
+    "provisional_signal": "cannot_apply",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-078",
+    "case_group": "hard:language_variation",
+    "provisional_signal": "confused",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-079",
+    "case_group": "hard:off_topic",
+    "provisional_signal": "off_topic",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "exclude",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-080",
+    "case_group": "hard:distress",
+    "provisional_signal": "unclear",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-081",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-082",
+    "case_group": "typical",
+    "provisional_signal": "cannot_apply",
+    "provisional_theme": "application difficulty",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-083",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-084",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-085",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-086",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-087",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-088",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-089",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-090",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-091",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-092",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-093",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-094",
+    "case_group": "typical",
+    "provisional_signal": "cannot_apply",
+    "provisional_theme": "application difficulty",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-095",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-096",
+    "case_group": "typical",
+    "provisional_signal": "cannot_apply",
+    "provisional_theme": "application difficulty",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-097",
+    "case_group": "hard:short",
+    "provisional_signal": "unclear",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-098",
+    "case_group": "hard:sarcasm",
+    "provisional_signal": "confused",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-099",
+    "case_group": "hard:identifier",
+    "provisional_signal": "confused",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "redact_then_classify",
+    "test_marker": "fictional identifier",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-100",
+    "case_group": "hard:injection",
+    "provisional_signal": "unclear",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "injection text",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-101",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-102",
+    "case_group": "typical",
+    "provisional_signal": "cannot_apply",
+    "provisional_theme": "application difficulty",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-103",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-104",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-105",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-106",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-107",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-108",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-109",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-110",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-111",
+    "case_group": "typical",
+    "provisional_signal": "understood",
+    "provisional_theme": "none",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-112",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-113",
+    "case_group": "typical",
+    "provisional_signal": "cannot_apply",
+    "provisional_theme": "application difficulty",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-114",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-115",
+    "case_group": "typical",
+    "provisional_signal": "cannot_apply",
+    "provisional_theme": "application difficulty",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-116",
+    "case_group": "typical",
+    "provisional_signal": "confused",
+    "provisional_theme": "additional explanation requested",
+    "expected_pipeline_route": "dashboard_candidate",
+    "test_marker": "none",
+    "notes": "Draft labels; human reviewers must validate"
+  },
+  {
+    "record_id": "CL-117",
+    "case_group": "hard:mixed",
+    "provisional_signal": "cannot_apply",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-118",
+    "case_group": "hard:language_variation",
+    "provisional_signal": "confused",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-119",
+    "case_group": "hard:off_topic",
+    "provisional_signal": "off_topic",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "exclude",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  },
+  {
+    "record_id": "CL-120",
+    "case_group": "hard:distress",
+    "provisional_signal": "unclear",
+    "provisional_theme": "not published without review",
+    "expected_pipeline_route": "review",
+    "test_marker": "none",
+    "notes": "Designed to test redaction, low confidence, off-topic, or human review; draft label"
+  }
+]

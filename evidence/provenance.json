@@ -1,0 +1,13 @@
+{
+  "evaluation": "Final Perplexity full run, final prompt; source hashes captured after completion",
+  "model": "openai/gpt-6.2-sol",
+  "provider": "perplexity",
+  "web_tools": false,
+  "sha256": {
+    "engine.py": "9304ccbbf70c7b7eae55d6cce94fc046bdc24a55ced7ee3111e0413dd719a5a3",
+    "prompts.txt": "f76f43f0d970e0d8fd91c996a8cc713d84bb13a824afb31ae256903a97f60f02",
+    "data/reflections.json": "699adf055687a9338eda0d8425b24597078507b229d09860bc30390671eb2b31",
+    "data/draft_labels.json": "227c8fa2bfe037285db9a5625dae0ff9a0ab81868a3df0388b081e612e6ae713",
+    "data/course_context.json": "1abef8ca1722770c28b01e221139a611a408a30e71e14197ef53fa154a414cbb"
+  }
+}
