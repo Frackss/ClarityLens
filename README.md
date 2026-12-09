@@ -1,5 +1,15 @@
 # ClarityLens
 
+## Open the browser demo
+
+[Launch ClarityLens on GitHub Pages](https://frackss.github.io/ClarityLens/)
+
+The Pages version runs entirely in your browser: six dashboard views, saved Perplexity evaluation results, rules-based reflection submissions, review controls, teaching decisions, and aggregate export. Changes stay in the current tab and reset on refresh. No API key is needed. Live AI calls are supported by the local Python version below.
+
+**One-time publishing setup:** In repository Settings → Pages, choose **Deploy from a branch**, **main**, and **/docs**, then Save. GitHub builds the site after saving.
+
+To regenerate the Pages bundle after source changes: `python3 build_pages.py`. Verify the browser engine with `node tests/test_pages.cjs`. This checks all 120 classifications against Python, all six cached AI dashboards, and submission/review/reset flows.
+
 A magnifying glass on class understanding. A small, runnable MVP for the NYU SPS Emerging Technologies final project, Fall 2026.
 
 **Status: synthetic-data demonstrator, not an institutional service.** Runs offline with a transparent rules baseline; live Perplexity classification is connected, with separate reproducible evidence. No student grading, ranking, identification, or individual monitoring.

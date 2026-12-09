@@ -47,3 +47,8 @@ Model: `openai/gpt-6.2-sol` through Perplexity Agent API, using the final commit
 The live classifier sometimes chooses a different objective from the student's selection. It also abstains on ambiguous or mixed cases. Its lower agreement must be reported, not reframed as success. Independent reference labels and a held-out set are still necessary before making accuracy or model-superiority claims.
 
 An earlier interrupted/failed transport run is preserved as `evidence/initial-transport-run.json`. During integration, individual live checks also revealed false personal-support flags on ordinary explanation requests. The prompt was clarified and the final full dataset was rerun from scratch, sequentially, with bounded retries for transient HTTP failures. This is development iteration, not held-out validation. The successful final evidence is `live-evaluation.json`, `live-predictions.json`, and `ai-results.csv`.
+
+
+## GitHub Pages browser version
+
+`node tests/test_pages.cjs` passes: 120 JavaScript/Python classification comparisons; all six saved AI aggregates including suppression and rounding; browser submission, safety review rejection, exclusion, teaching decisions, reset and cached-result restore. New reflections use the rules comparator; the AI figures remain the original recorded evaluation. Browser session state is isolated per visitor, held only in memory, and reset on refresh. This test does not claim an interactive visual browser audit.
